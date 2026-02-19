@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #283048, #859398);
+  color: #fff;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #fefefe;
+}
+
+.board {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.column {
+  background-color: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  width: 30%;
+  min-height: 400px;
+  padding: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+}
+
+.column h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.task {
+  background: rgba(255,255,255,0.9);
+  color: #333;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: move;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+  user-select: none;
+}
+
+.task:hover {
+  background: #fff;
+  transform: scale(1.02);
+}
+
+.new-task {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 8px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #e6b800;
+}
+.column.drag-over {
+  background-color: rgba(255,255,255,0.3);
+}
+
+@media (max-width: 768px) {
+  .board {
+    flex-direction: column;
+  }
+  .column {
+    width: 100%;
+  }
+}
